@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akriti Kumar Websites</title>
+<meta name="description" content="Akriti Kumar — independent web designer and developer. Shopify, Wix, WordPress, Framer and custom-code websites for brands in India, the US, Canada and the UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, warm, unhurried studio — never salesy
+   IDEA: a contact sheet of live websites — each project is a browser window on a proof sheet
+   PICTURE: a softly fanned stack of browser windows in the hero, named after client sites
+   COLOUR and TYPE: one warm stone hue in tones from paper to espresso; Instrument Serif headings + Inter body
+   LAYOUT: airy full-width bands, serif headings left, two doors (clients / recruiters) */
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ef,#1a1816);--ink:light-dark(#2e2a26,#ece6df);--mute:light-dark(#7a726a,#a39a90);--line:light-dark(#e3ddd5,#33302c);--soft:light-dark(#ede8e1,#221f1c);--tone:light-dark(#b3a99d,#6f675e);--inv:light-dark(#f6f3ef,#1a1816);--sh:0 18px 40px -18px light-dark(rgba(0,0,0,.18),rgba(0,0,0,.6))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.d{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5vw,52px)}
+h3{font-size:26px}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border:1px solid var(--ink);border-radius:999px;transition:background .25s,color .25s;font:400 15px Inter,sans-serif;text-decoration:none;background:none;color:var(--ink);cursor:pointer}
+.btn.fill{background:var(--ink);color:var(--inv)}
+.btn:hover{background:var(--mute);border-color:var(--mute);color:var(--inv)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--mute);outline-offset:3px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-family:"Instrument Serif",Georgia,serif;font-size:26px;text-decoration:none;margin-inline-end:auto}
+.logo span{color:var(--tone)}
+nav ul{display:flex;gap:4px 22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:400;font-size:15px;padding:10px 0;display:inline-block}
+nav ul a:hover{color:var(--mute)}
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(48px,6.6vw,88px)}
+.hero h1 em{font-style:italic;color:var(--mute)}
+.lede{font-size:18px;margin:24px 0 32px;color:var(--mute)}
+.doors{display:flex;flex-wrap:wrap;gap:12px}
+.stack{position:relative;height:clamp(340px,40vw,500px)}
+.win{position:absolute;width:74%;aspect-ratio:16/11;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh);display:flex;flex-direction:column;overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.win:nth-child(1){left:0;top:0;transform:rotate(-4deg)}
+.win:nth-child(2){left:22%;top:16%;transform:rotate(2deg)}
+.win:nth-child(3){left:10%;top:36%;transform:rotate(-1deg)}
+.stack:hover .win:nth-child(1){transform:rotate(-7deg) translate(-12px,-8px)}
+.stack:hover .win:nth-child(2){transform:rotate(4deg) translate(14px,-4px)}
+.bar{display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line);font-size:12px;color:var(--mute)}
+.bar i{width:9px;height:9px;border-radius:50%;background:var(--line);flex:none}
+.bar b{font-weight:500;margin-inline-start:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scr{flex:1;position:relative;background:var(--soft);display:grid;place-items:center;padding:16px;text-align:center}
+.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.scr .d{font-size:clamp(26px,3vw,40px)}
+.scr small{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+/* stats */
+.stats{border-block:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 max(5vw,16px);max-width:calc(1240px + 10vw)}
+.stat{padding:28px max(2vw,12px);border-inline-start:1px solid var(--line)}
+.stat:first-child{border:0;padding-inline-start:0}
+.stat .d{font-size:clamp(40px,5vw,64px);display:block}
+.stat span:not(.d){font-size:14px;color:var(--mute)}
+/* work */
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:0 20px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:400 14px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--inv)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px}
+.card{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.card .scr{aspect-ratio:16/10;flex:none}
+.card .body{padding:18px 18px 20px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px;flex:1}
+.card p{font-size:15px;color:var(--mute);margin:0}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;background:var(--soft);border-radius:999px;color:var(--mute);padding:2px 9px;white-space:nowrap}
+.go{display:flex;justify-content:space-between;align-items:center}
+.go em{font-style:normal;font-size:14px;font-weight:400;white-space:nowrap}
+.card:hover .go em{color:var(--mute)}
+.more{margin-top:32px;color:var(--mute)}
+/* services */
+.dark{background:light-dark(#3a342f,#24211e);color:#efe9e2}
+.dark .btn{border-color:var(--inv);color:var(--inv)}
+.dark .btn.fill{background:var(--inv);color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;margin-top:40px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.svc{padding:28px 28px 28px 0;border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.svc h3{margin-bottom:10px}
+.svc p{opacity:.78;font-size:15px}
+.plat{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px}
+.plat span{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(26px,3.2vw,40px);opacity:.9}
+.plat span:nth-child(odd){font-style:italic;opacity:.55}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:36px}
+.step{border-top:1px solid var(--ink);padding-top:18px}
+.step h3{margin-bottom:8px}
+.step p{font-size:15px;color:var(--mute)}
+/* hire */
+.hire .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+.soft{background:var(--soft)}
+.side{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:start}
+.me{margin:0}
+.side .tl li{grid-template-columns:minmax(0,1fr);gap:4px}
+.me img{display:block;width:100%;height:auto;aspect-ratio:629/793;object-fit:cover;border-radius:14px;filter:saturate(.8);box-shadow:var(--sh)}
+.me figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--tone)}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--tone)}
+.tl time{font-weight:400;font-size:14px;white-space:nowrap}
+.tl h3{font-size:22px;margin-bottom:4px}
+.tl p{font-size:15px;color:var(--mute);margin:0}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 32px}
+.skills span{font-size:14px;padding:6px 14px;background:var(--bg);border-radius:999px}
+/* contact */
+.contact h2{font-size:clamp(48px,7vw,96px)}
+.contact h2 em{font-style:italic;opacity:.6}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:40px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.way{padding:22px 20px 22px 0;border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent);text-decoration:none;display:block}
+.way small{display:block;font-size:13px;opacity:.7}
+.way b{font-weight:400;overflow-wrap:anywhere}
+a.way:hover b{opacity:.6}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.hero .wrap,.hire .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1100px){.side{grid-template-columns:minmax(0,1fr)}.me{max-width:340px}}
+@media(max-width:600px){nav ul{gap:4px 16px}nav ul a{font-size:14px}.stack{height:300px}.win{width:82%}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}.btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="logo" href="#top">Akriti Kumar<span>.</span></a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#hire">For recruiters</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Considered websites for <em>growing</em> brands.</h1>
+    <p class="lede">I'm Akriti, an independent web designer and developer in New Delhi. I design and build websites for founders, advisors and growing brands, from Shopify stores to personal sites and custom-coded builds, for clients in India, the US, Canada and the UK. I also work quietly behind the scenes as a build partner for agencies.</p>
+    <div class="doors">
+      <a class="btn fill" href="#contact">Get in touch</a>
+      <a class="btn" href="#hire">Hiring? About my work</a>
+    </div>
+  </div>
+  <div class="stack" aria-hidden="true" id="hero-stack"></div>
+</div></header>
+
+<section class="stats" aria-label="At a glance"><div class="wrap">
+  <div class="stat"><span class="d">30+</span><span>clients served</span></div>
+  <div class="stat"><span class="d">4</span><span>countries: IN, US, CA, UK</span></div>
+  <div class="stat"><span class="d">5</span><span>platforms, plus custom code</span></div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="head">
+    <h2>Selected work</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="shop" aria-pressed="false">E-commerce</button>
+      <button type="button" data-f="site" aria-pressed="false">Brand &amp; service sites</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="more">There are plenty more, including white-label builds I can't list publicly. Ask and I'll share the right examples for your industry.</p>
+</div></section>
+
+<section class="band dark" id="services"><div class="wrap">
+  <h2>What I do</h2>
+  <div class="cols">
+    <div class="svc"><h3>E-commerce stores</h3><p>Shopify builds that are ready to sell: catalogue setup, collections, payments, shipping, apps, and product pages written to convert.</p></div>
+    <div class="svc"><h3>Brand &amp; service websites</h3><p>Sites for advisors, clinics, coaches and agencies that explain the offer clearly and turn visitors into enquiries.</p></div>
+    <div class="svc"><h3>Landing pages for ads</h3><p>Simple, focused pages for Meta and Google campaigns, with tracking set up from the start.</p></div>
+    <div class="svc"><h3>Redesigns &amp; care</h3><p>Rebuilding outdated sites, fixing flow and structure, SEO basics, and ongoing updates on retainer or per job.</p></div>
+  </div>
+  <div class="plat" aria-label="Platforms"><span>Shopify</span><span>Wix</span><span>WordPress</span><span>Framer</span><span>Squarespace</span><span>HTML / Vercel</span></div>
+</div></section>
+
+<section class="band" id="process"><div class="wrap">
+  <h2>How a project runs</h2>
+  <div class="steps">
+    <div class="step"><h3>Brief &amp; plan</h3><p>We review your brand, name and logo, agree on scope, cost and a launch date, and set goals such as sales, leads or bookings.</p></div>
+    <div class="step"><h3>Look &amp; feel</h3><p>A mood board and site map that fit your business and audience, signed off before anything gets built.</p></div>
+    <div class="step"><h3>Build</h3><p>Responsive design and development on the right platform, with on-page SEO and speed handled along the way.</p></div>
+    <div class="step"><h3>Launch &amp; after</h3><p>Handover with a walkthrough, then a maintenance retainer or pay-per-update support, whichever suits you.</p></div>
+  </div>
+</div></section>
+
+<section class="band soft hire" id="hire"><div class="wrap">
+  <div>
+    <h2>For recruiters</h2>
+    <p style="margin-top:20px">I bring audit rigour from Deloitte together with hands-on delivery of digital products. I've managed client websites, e-commerce operations and agency partnerships end to end, from scoping and timelines through to launch.</p>
+    <p>I'm open to roles in <b>website, e-commerce and digital project management</b>, and <b>product and business operations</b>. I'm based in New Delhi.</p>
+    <div class="skills">
+      <span>Project scoping &amp; delivery</span><span>Stakeholder management</span><span>Shopify operations</span><span>Meta ads &amp; funnels</span><span>Site architecture &amp; UX</span><span>SEO</span><span>Process &amp; controls</span><span>Vendor / agency management</span>
+    </div>
+    <div class="doors">
+      <a class="btn fill" href="https://www.linkedin.com/in/akriti-kumar-ab4a9120a" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="mailto:thewebsitestudiobyakriti@gmail.com?subject=CV%20request">Request my CV</a>
+    </div>
+  </div>
+  <div class="side">
+  <figure class="me"><img src="img/akriti-kumar.jpg" alt="Akriti Kumar" width="629" height="793" loading="lazy"><figcaption>Akriti Kumar, New Delhi</figcaption></figure>
+  <ol class="tl">
+    <li><time>Jan 2025 – now</time><div><h3>Independent Web Designer &amp; Developer</h3><p>The Website Studio by Akriti. Over 30 client builds in four countries across Shopify, Wix, WordPress, Framer and custom code. White-label build partner for several digital marketing agencies.</p></div></li>
+    <li><time>Sep 2023 – Dec 2024</time><div><h3>Audit Analyst, Deloitte USI</h3><p>Audit engagements with a focus on accuracy, documentation and process controls.</p></div></li>
+  </ol>
+  </div>
+</div></section>
+
+<section class="band dark contact" id="contact"><div class="wrap">
+  <h2>Let's make something <em>lovely</em>.</h2>
+  <p style="margin-top:20px;opacity:.8">Tell me a little about your project and your timeline, and I'll get back to you within a day.</p>
+  <div class="doors" style="margin-top:28px">
+    <a class="btn fill" href="https://calendly.com/thewebsitestudiobyakriti/30min" target="_blank" rel="noopener">Book a 30-minute chat ↗</a>
+  </div>
+  <div class="ways">
+    <a class="way" href="mailto:thewebsitestudiobyakriti@gmail.com"><small>Email</small><b>thewebsitestudiobyakriti@gmail.com</b></a>
+    <a class="way" href="tel:+919910078728"><small>Phone / WhatsApp</small><b>+91 99100 78728</b></a>
+    <a class="way" href="https://instagram.com/the_website_studio" target="_blank" rel="noopener"><small>Instagram</small><b>@the_website_studio</b></a>
+    <a class="way" href="https://www.linkedin.com/in/akriti-kumar-ab4a9120a" target="_blank" rel="noopener"><small>LinkedIn</small><b>Akriti Kumar</b></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> The Website Studio by Akriti</span><span>Designed and built by Akriti Kumar, New Delhi</span></div></footer>
+
+<script>
+{
+  // Edit projects here. "img" is optional: drop a screenshot path (e.g. "img/punjab.webp") to replace the live preview.
+  const P=[
+{img:"img/monar.jpg",n:"Monar Advisory Group",u:"https://www.monaradvisorygroup.com/",t:"site",d:"Leadership succession and executive transition advisory for boards, CEOs and founders.",g:["Wix","Advisory","Global"]},
+    {img:"img/ivor.jpg",n:"Ivor Jewels",u:"https://ivorjewels.com/",t:"shop",d:"D2C fashion-jewellery store with full catalogue setup, product pages and Meta ads integration.",g:["D2C","Jewellery","India"]},
+    {img:"img/nukba.jpg",n:"Nukba Clothing",u:"https://www.nukbaclothing.com/",t:"shop",d:"Gen-Z streetwear store for the Indian market, with product data and ad-ready collections.",g:["D2C","Streetwear","India"]},
+    {img:"img/dental.jpg",n:"Dr Sanjay Kumar's Dental Clinic",u:"https://www.delhidentistclinic.com/",t:"site",d:"Clinic website covering implants, braces and full-mouth rehabilitation across two South Delhi locations.",g:["Custom code","Healthcare","India"]},
+    {img:"img/vincent.jpg",n:"Vincent Vetro",u:"https://www.vincentvetro.com/",t:"site",d:"Personal brand site for a keynote speaker, author and executive coach.",g:["Wix","Speaker","Canada"]},
+    {img:"img/shecounsel.jpg",n:"She Counsel",u:"https://www.shecounselcommunity.com/",t:"shop",d:"Community site and shop for a women's collective, selling curated in-person experiences and a manifestation journal.",g:["Community","Experiences","India"]},
+    {img:"img/medulla.jpg",n:"Medulla Ocean",u:"https://www.medullaocean.com/home-2",t:"site",d:"Management and creative development company for artists and athletes, restructured for a clearer flow.",g:["Wix","Entertainment","USA"]},
+    {img:"img/nickair.jpg",n:"Nickair Travels",u:"https://www.nickairinc.com/",t:"site",d:"Site for an IATA-approved travel management company handling flights, visas and events for universities and corporates.",g:["Wix","Travel","India"]},
+    {img:"img/punjab.jpg",n:"Punjab Shoe Co.",u:"https://punjabshoeco.com/",t:"shop",d:"Online store for a Delhi footwear retailer selling men's and women's shoes, sandals and loafers.",g:["Shopify","Footwear","India"]},
+    {img:"img/navaan.jpg",n:"Navaan",u:"https://www.navaan.co/",t:"site",d:"Founder-focused growth firm offering growth marketing, outbound and capital advisory.",g:["Wix","Agency","India / USA"]}
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const host=u=>u.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"");
+  // Live screenshot via WordPress mShots; hides itself and shows the typographic card if blocked.
+  const shot=p=>p.img||("https://s0.wp.com/mshots/v1/"+encodeURIComponent(p.u)+"?w=1000&h=625");
+  const screen=(p,big)=>`<div class="scr"><div><span class="d">${esc(p.n)}</span><small>${esc(host(p.u))}</small></div><img src="${esc(shot(p))}" alt="" loading="lazy" onerror="this.remove()"></div>`;
+  const grid=document.getElementById("grid");
+  const render=f=>{
+    grid.innerHTML=P.filter(p=>f==="all"||p.t===f).map(p=>`<a class="card" href="${esc(p.u)}" target="_blank" rel="noopener">${screen(p)}<div class="body"><div class="go"><h3>${esc(p.n)}</h3><em>Visit ↗</em></div><p>${esc(p.d)}</p><div class="tags">${p.g.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div></a>`).join("");
+  };
+  render("all");
+  document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+    render(b.dataset.f);
+  }));
+  const hero=[P[0],P[1],P[2]];
+  document.getElementById("hero-stack").innerHTML=hero.map(p=>`<div class="win"><div class="bar"><i></i><i></i><i></i><b>${esc(host(p.u))}</b></div>${screen(p,1)}</div>`).join("");
+  document.getElementById("yr").textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
